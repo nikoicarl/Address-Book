@@ -6,10 +6,10 @@ const bodyParser = require("body-parser");
 const app = express();
 
 // Connections
-const dbConnect = require('./dbConnect.js');
-const loginController = require('./controllers/loginController.js');
-const dashboardController = require('./controllers/dashboardController.js');
-const userFetchController = require('./controllers/userFetchController.js');
+const dbConnect = require('./Backend/dbConnect.js');
+const loginController = require('./Backend/controllers/loginController.js');
+const dashboardController = require('./Backend/controllers/dashboardController.js');
+const userFetchController = require('./Backend/controllers/userFetchController.js');
 
 // Use Cors
 app.use(express.json());
