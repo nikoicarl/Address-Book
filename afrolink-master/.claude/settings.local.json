@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\\\\frontend\\\\src\" -type f -name \"*.js\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path '\\\\\\\\\\\\\\\\wsl.localhost\\\\\\\\Ubuntu\\\\\\\\home\\\\\\\\carln\\\\\\\\sites\\\\\\\\afrolink\\\\\\\\frontend\\\\\\\\src' -Recurse -Filter '*.js' | Select-String -Pattern 'VendorDashboard' | Select-Object -First 10 -ExpandProperty Path\")",
+      "Bash(cmd /c \"dir \\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\\\\frontend\\\\src\")",
+      "Bash(wsl -e bash -c \"grep -rl 'VendorDashboard' /home/carln/sites/afrolink/frontend/src --include='*.js' 2>/dev/null | head -10\")",
+      "Bash(wsl -e bash -c \"grep -n 'BRAND' /home/carln/sites/afrolink/frontend/src/pages/vendor/Dashboard.js | head -20\")",
+      "Bash(wsl -e bash -c \"head -30 /home/carln/sites/afrolink/frontend/src/pages/vendor/Dashboard.js\")",
+      "Bash(wsl -e bash -c \"cat /home/carln/sites/afrolink/frontend/src/styles/designTokens.js\")",
+      "Bash(tree -L 3 -I 'node_modules' \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\\\\backend\")",
+      "Bash(find \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\\\\backend\" -type d -not -path \"*/node_modules*\")",
+      "Bash(find \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\\\\backend\" -type f \\\\\\( -name \"*schema*\" -o -name \"*migration*\" -o -name \"*init*\" -o -name \"*.sql\" \\\\\\))",
+      "Bash(cd /mnt/wsl.localhost/Ubuntu/home/carln/sites/afrolink && pwd)",
+      "Read(//mnt/wsl.localhost/Ubuntu/home/carln/sites/**)",
+      "Bash(ls -la \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\carln\\\\sites\\\\afrolink\")"
+    ]
+  }
+}

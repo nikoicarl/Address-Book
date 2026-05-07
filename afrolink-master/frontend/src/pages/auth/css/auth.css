@@ -1,0 +1,994 @@
+/*
+ * AfroLink — Login Page Styles
+ * Pairs with: Login.jsx
+ * Icons: Font Awesome 6  +  Ionicons 7
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ─── Variables ─── */
+:root {
+  --al-amber:       #C4622D;
+  --al-amber-dark:  #A0522D;
+  --al-amber-light: #E8845A;
+  --al-cream:       #FDF6EE;
+  --al-charcoal:    #1A1410;
+  --al-warm-gray:   #6B5B4E;
+  --al-text-muted:  #8A7060;
+  --al-border:      rgba(196, 98, 45, 0.16);
+}
+
+/* ─── Layout ─── */
+.al-auth-wrap {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ─── Left Panel ─── */
+.al-auth-left {
+  position: relative;
+  width: 50%;
+  min-height: 100vh;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.al-auth-left-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #7C3D12;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Decorative pattern overlay */
+.al-auth-pattern {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(20, 10, 5, 0.38) 0%,
+    rgba(124, 61, 18, 0.22) 50%,
+    rgba(20, 10, 5, 0.68) 100%
+  );
+}
+
+.al-auth-left-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px 40px;
+}
+
+/* Logo badge */
+.al-auth-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.al-auth-logo-badge i {
+  color: var(--al-amber-light);
+  font-size: 1.4rem;
+}
+
+/* Left panel bottom text */
+.al-auth-left-bottom h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+
+.al-auth-left-bottom p {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.98rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ─── Right Panel ─── */
+.al-auth-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 40px;
+  background: var(--al-cream);
+  overflow-y: auto;
+}
+
+.al-auth-form-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.al-auth-form-box h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--al-charcoal);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.al-auth-form-box .subtitle {
+  font-size: 0.9rem;
+  color: var(--al-warm-gray);
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* ─── Form Fields ─── */
+.al-form-group {
+  margin-bottom: 20px;
+}
+
+.al-form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--al-charcoal);
+  margin-bottom: 7px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.al-form-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.92rem;
+  font-family: 'Poppins', sans-serif;
+  color: var(--al-charcoal);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.al-form-input:focus {
+  border-color: var(--al-amber);
+  box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.11);
+}
+
+.al-form-input::placeholder {
+  color: #C0AFA5;
+}
+
+/* Forgot password link */
+.al-forgot {
+  text-align: right;
+  margin-bottom: 24px;
+}
+
+.al-forgot a {
+  font-size: 0.82rem;
+  color: var(--al-amber);
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.al-forgot a:hover { opacity: 0.72; }
+
+/* ─── Primary Button ─── */
+.al-btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--al-amber);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 18px rgba(196, 98, 45, 0.30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.al-btn-primary:hover:not(:disabled) {
+  background: var(--al-amber-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(196, 98, 45, 0.38);
+}
+
+.al-btn-primary:disabled {
+  opacity: 0.68;
+  cursor: not-allowed;
+}
+
+/* ─── Divider ─── */
+.al-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 26px 0;
+  font-size: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+  color: #B8A89A;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.al-divider::before,
+.al-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--al-border);
+}
+
+/* ─── Social Buttons ─── */
+.al-social-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.al-social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.88rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: var(--al-charcoal);
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.18s, transform 0.15s;
+}
+
+.al-social-btn:hover {
+  border-color: var(--al-amber);
+  box-shadow: 0 3px 12px rgba(196, 98, 45, 0.13);
+  transform: translateY(-1px);
+}
+
+.al-social-google i  { color: #EA4335; }
+.al-social-facebook i { color: #1877F2; }
+
+/* ─── Trust Badge ─── */
+.al-trust-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  color: #B8A89A;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 22px;
+}
+
+.al-trust-badge i {
+  color: var(--al-amber);
+  font-size: 0.85rem;
+}
+
+/* ─── Footer ─── */
+.al-auth-footer {
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--al-warm-gray);
+  font-family: 'Poppins', sans-serif;
+}
+
+.al-auth-footer a {
+  color: var(--al-amber);
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.al-auth-footer a:hover { opacity: 0.72; }
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .al-auth-wrap {
+    flex-direction: column;
+  }
+
+  .al-auth-left {
+    width: 100%;
+    min-height: 260px;
+    max-height: 300px;
+  }
+
+  .al-auth-left-content {
+    min-height: 260px;
+    padding: 28px 24px;
+  }
+
+  .al-auth-left-bottom h2 {
+    font-size: 1.6rem;
+  }
+
+  .al-auth-right {
+    padding: 36px 20px;
+  }
+}/*
+ * AfroLink — Auth Page Styles (Login + Register)
+ * Pairs with: Login.jsx, Register.jsx
+ * Icons: Font Awesome 6  +  Ionicons 7
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ═══════════════════════════════════════════════════════════
+   Variables
+   ═══════════════════════════════════════════════════════════ */
+:root {
+  --al-amber:       #C4622D;
+  --al-amber-dark:  #A0522D;
+  --al-amber-light: #E8845A;
+  --al-cream:       #FDF6EE;
+  --al-charcoal:    #1A1410;
+  --al-warm-gray:   #6B5B4E;
+  --al-text-muted:  #8A7060;
+  --al-border:      rgba(196, 98, 45, 0.16);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Layout
+   ═══════════════════════════════════════════════════════════ */
+.al-auth-wrap {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Left Panel
+   ═══════════════════════════════════════════════════════════ */
+.al-auth-left {
+  position: relative;
+  width: 50%;
+  min-height: 100vh;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.al-auth-left-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #7C3D12;
+  background-size: cover;
+  background-position: center;
+}
+
+.al-auth-pattern {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(20, 10, 5, 0.38) 0%,
+    rgba(124, 61, 18, 0.22) 50%,
+    rgba(20, 10, 5, 0.68) 100%
+  );
+}
+
+.al-auth-left-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px 40px;
+}
+
+.al-auth-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.al-auth-logo-badge i {
+  color: var(--al-amber-light);
+  font-size: 1.4rem;
+}
+
+.al-auth-left-bottom h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+
+.al-auth-left-bottom p {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.98rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Right Panel
+   ═══════════════════════════════════════════════════════════ */
+.al-auth-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 40px;
+  background: var(--al-cream);
+  overflow-y: auto;
+}
+
+/* Register variant — left-aligned, scrollable, more padding */
+.al-auth-right--register {
+  align-items: flex-start;
+  padding: 32px 64px;
+}
+
+.al-auth-form-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.al-auth-form-box h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--al-charcoal);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.al-auth-form-box .subtitle {
+  font-size: 0.9rem;
+  color: var(--al-warm-gray);
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* ─── Header row (title + close button) ─── */
+.al-auth-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.al-auth-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(196, 98, 45, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--al-text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.al-auth-close-btn:hover {
+  background: rgba(196, 98, 45, 0.15);
+}
+
+/* ─── Mobile logo (hidden on desktop) ─── */
+.al-mobile-logo {
+  display: none;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Role Selector  (Register only)
+   ═══════════════════════════════════════════════════════════ */
+.al-role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.al-role-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px 10px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  user-select: none;
+}
+
+.al-role-card:hover {
+  border-color: var(--al-amber);
+  box-shadow: 0 2px 10px rgba(196, 98, 45, 0.10);
+}
+
+.al-role-card.active {
+  border-color: var(--al-amber);
+  background: rgba(196, 98, 45, 0.06);
+  box-shadow: 0 2px 14px rgba(196, 98, 45, 0.15);
+}
+
+.al-role-card .role-icon {
+  font-size: 1.2rem;
+  color: var(--al-amber);
+  margin-bottom: 2px;
+}
+
+.al-role-card .role-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  color: var(--al-charcoal);
+  line-height: 1.2;
+}
+
+.al-role-card .role-desc {
+  font-size: 0.7rem;
+  font-family: 'Poppins', sans-serif;
+  color: var(--al-text-muted);
+  line-height: 1.2;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Form Fields
+   ═══════════════════════════════════════════════════════════ */
+.al-form-group {
+  margin-bottom: 20px;
+}
+
+.al-form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--al-charcoal);
+  margin-bottom: 7px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.al-form-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.92rem;
+  font-family: 'Poppins', sans-serif;
+  color: var(--al-charcoal);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.al-form-input:focus {
+  border-color: var(--al-amber);
+  box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.11);
+}
+
+.al-form-input::placeholder {
+  color: #C0AFA5;
+}
+
+/* Select dropdown — matches input styling */
+.al-select {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.92rem;
+  font-family: 'Poppins', sans-serif;
+  color: var(--al-charcoal);
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%238A7060' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.al-select:focus {
+  border-color: var(--al-amber);
+  box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.11);
+}
+
+.al-select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background-color: #f9f4ef;
+}
+
+/* Password visibility toggle */
+.al-pw-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--al-text-muted);
+  font-size: 0.9rem;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.al-pw-toggle:hover {
+  color: var(--al-amber);
+}
+
+/* Forgot password link */
+.al-forgot {
+  text-align: right;
+  margin-bottom: 24px;
+}
+
+.al-forgot a {
+  font-size: 0.82rem;
+  color: var(--al-amber);
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.al-forgot a:hover { opacity: 0.72; }
+
+/* Terms line below submit button */
+.al-terms {
+  font-size: 0.76rem;
+  color: var(--al-text-muted);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.al-terms a {
+  color: var(--al-amber);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.al-terms a:hover { opacity: 0.72; }
+
+/* ═══════════════════════════════════════════════════════════
+   Primary Button
+   ═══════════════════════════════════════════════════════════ */
+.al-btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--al-amber);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 18px rgba(196, 98, 45, 0.30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.al-btn-primary:hover:not(:disabled) {
+  background: var(--al-amber-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(196, 98, 45, 0.38);
+}
+
+.al-btn-primary:disabled {
+  opacity: 0.68;
+  cursor: not-allowed;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Divider
+   ═══════════════════════════════════════════════════════════ */
+.al-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 26px 0;
+  font-size: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+  color: #B8A89A;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.al-divider::before,
+.al-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--al-border);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Social Buttons
+   ═══════════════════════════════════════════════════════════ */
+.al-social-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.al-social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 1.5px solid var(--al-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.88rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: var(--al-charcoal);
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.18s, transform 0.15s;
+}
+
+.al-social-btn:hover {
+  border-color: var(--al-amber);
+  box-shadow: 0 3px 12px rgba(196, 98, 45, 0.13);
+  transform: translateY(-1px);
+}
+
+.al-social-google i  { color: #EA4335; }
+.al-social-facebook i { color: #1877F2; }
+
+/* ═══════════════════════════════════════════════════════════
+   Trust Badge
+   ═══════════════════════════════════════════════════════════ */
+.al-trust-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  color: #B8A89A;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 22px;
+}
+
+.al-trust-badge i {
+  color: var(--al-amber);
+  font-size: 0.85rem;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Footer
+   ═══════════════════════════════════════════════════════════ */
+.al-auth-footer {
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--al-warm-gray);
+  font-family: 'Poppins', sans-serif;
+}
+
+.al-auth-footer a {
+  color: var(--al-amber);
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.al-auth-footer a:hover { opacity: 0.72; }
+
+/* ═══════════════════════════════════════════════════════════
+   Responsive  —  Tablet  ≤ 900px
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+  /* Hide the image panel; right side takes full width */
+  .al-auth-left {
+    display: none;
+  }
+
+  .al-auth-wrap {
+    display: block;
+  }
+
+  .al-auth-right {
+    padding: 32px 40px;
+    min-height: 100dvh;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: flex-start;
+  }
+
+  /* Register panel same treatment */
+  .al-auth-right--register {
+    padding: 28px 40px;
+  }
+
+  .al-auth-form-box {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  /* Show the mini logo now that the left panel is gone */
+  .al-mobile-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    color: var(--al-amber);
+    margin-bottom: 20px;
+  }
+
+  .al-mobile-logo i {
+    font-size: 1.2rem;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Responsive  —  Mobile  ≤ 600px
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 600px) {
+  .al-auth-right,
+  .al-auth-right--register {
+    padding: 20px 20px 48px;
+  }
+
+  .al-auth-header-row {
+    margin-bottom: 16px;
+  }
+
+  .al-auth-header-row h1,
+  .al-auth-form-box h1 {
+    font-size: 1.55rem;
+  }
+
+  /* Role cards: switch to a compact horizontal list */
+  .al-role-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .al-role-card {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .al-role-card .role-icon {
+    font-size: 1.05rem;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .al-role-card .role-label {
+    font-size: 0.88rem;
+  }
+
+  .al-role-card .role-desc {
+    font-size: 0.72rem;
+  }
+
+  /* Stack label + desc vertically inside the card row */
+  .al-role-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  /* Form fields: generous tap targets, prevent iOS zoom */
+  .al-form-group {
+    margin-bottom: 14px;
+  }
+
+  .al-form-label {
+    font-size: 0.75rem;
+    margin-bottom: 5px;
+  }
+
+  .al-form-input,
+  .al-select {
+    min-height: 48px;
+    font-size: 1rem; /* 16px — prevents iOS auto-zoom */
+    padding: 12px 14px;
+  }
+
+  .al-select {
+    padding-right: 36px;
+  }
+
+  /* Social buttons: full-width stacked */
+  .al-social-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .al-social-btn {
+    min-height: 48px;
+    font-size: 0.92rem;
+  }
+
+  /* Submit button */
+  .al-btn-primary {
+    min-height: 50px;
+    font-size: 1rem;
+    margin-top: 4px;
+  }
+
+  .al-terms {
+    font-size: 0.73rem;
+  }
+
+  .al-auth-footer {
+    font-size: 0.82rem;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Responsive  —  Tiny  ≤ 380px  (small Android)
+   ═══════════════════════════════════════════════════════════ */
+@media (max-width: 380px) {
+  .al-auth-right,
+  .al-auth-right--register {
+    padding: 16px 14px 40px;
+  }
+
+  .al-auth-header-row h1,
+  .al-auth-form-box h1 {
+    font-size: 1.35rem;
+  }
+}
